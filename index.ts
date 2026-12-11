@@ -76,7 +76,7 @@ export class DealSyncMCPServer extends McpAgent {
                 },
                 {
                   name: "Solo LO",
-                  price: "$49/month (annual: $499/year)",
+                  price: "$19.95/month (annual: $199/year)",
                   description: "For independent originators who want to convert more referrals into closings.",
                   features: [
                     "Everything in Free",
