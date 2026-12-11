@@ -86,12 +86,12 @@ export class DealSyncMCPServer extends McpAgent {
                     "Lead nurture tracking",
                     "AI conversation import",
                     "Priority support",
-                    "14-day free trial"
+                    "30-day free trial"
                   ]
                 },
                 {
                   name: "Mortgage Team",
-                  price: "$129/month (annual: $1,315/year)",
+                  price: "Contact us",
                   description: "For small LO teams who share referral networks.",
                   features: [
                     "Everything in Solo",
@@ -103,7 +103,7 @@ export class DealSyncMCPServer extends McpAgent {
                 },
                 {
                   name: "Branch",
-                  price: "$199/month",
+                  price: "Contact us",
                   description: "For mortgage branches with 10+ originators.",
                   features: [
                     "Everything in Team",
@@ -113,7 +113,9 @@ export class DealSyncMCPServer extends McpAgent {
                   ]
                 }
               ],
-              free_trial: "14-day free trial on Solo and Team plans. No credit card required to start.",
+              free_trial: "30-day free trial of the full Solo LO plan. No credit card required to start.",
+              team_and_branch: "Team and Branch plans are quoted individually. Use the Branch inquiry form in the pricing section of https://www.dealsync.me/ to get a quote.",
+              pricing_url: "https://www.dealsync.me/pricing",
               signup_url: "https://app.dealsync.me"
             }, null, 2),
           },
